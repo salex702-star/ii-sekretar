@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b5ff5">
+  <title>ИИ секретарь</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">ИС</div>
+        <div class="brand-text">
+          <h1>ИИ секретарь</h1>
+          <p class="school" id="school">МБОУ «ФОСШ им. М.Б. Копытова»</p>
+        </div>
+      </div>
+      <div class="updated">Обновлено: <span id="updated"></span></div>
+    </header>
+
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="tab active" data-tab="deadlines" role="tab">Сроки</button>
+      <button class="tab" data-tab="mails" role="tab">Почта</button>
+      <button class="tab" data-tab="ref" role="tab">Справочник</button>
+      <button class="tab" data-tab="plan" role="tab">План</button>
+    </nav>
+
+    <main id="content" class="content"></main>
+
+    <footer class="foot">
+      Уведомления о письмах Цыбы, Крехтуновой, Гусевой приходят в чат с ботом «Ии секретарь».
+    </footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
